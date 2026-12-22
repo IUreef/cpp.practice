@@ -12,7 +12,7 @@ double V1, V2, V3;
     std::cout << "Enter R3: ";
     std::cin >> R3; 
 
-    // calcutions 
+    // calculations 
 
         RT = R1 + R2 + R3; // total resistance 
         I = V / RT; // Current 
