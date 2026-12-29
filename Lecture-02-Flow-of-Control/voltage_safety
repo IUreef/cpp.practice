@@ -1,0 +1,18 @@
+#include <iostream> 
+using namespace std;
+int main() {
+    double x;
+    cout << "Enter voltage: \n";
+    cin >> x;
+    if ( x >= 5 && x <= 12) //this is the correct notation to use in an if statement
+        cout << " Normal voltage!\n";
+    else if ( x >= 12)
+        cout << "Overvoltage! \n";
+    
+    else if (x < 0)
+        cout << "invalid \n";
+    else 
+        cout << "Undervoltage \n";
+    return 0;
+
+}
