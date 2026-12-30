@@ -1,0 +1,55 @@
+#include <iostream>
+using namespace std;
+int main(){
+    int x;
+    double I,R,V;
+            cout << "Electrical engineering Calculator \n"
+            << "----------------------------------\n"
+            << "1. Calculate Voltage \n"                     // this is interface
+            << "2. Calculate current \n"                    
+            << "3. Calculate resistance \n"
+            << "---------------------------------- \n "
+            << "select an option: ";
+            cin >> x;
+        switch (x){
+            case 1: 
+                    cout << "Enter current: ";
+                    cin >> I;
+                    cout << "Enter resistance: ";
+                    cin >> R;
+                V = I * R;
+                    cout << "Voltage: " << V << endl;
+                break;
+            case 2:
+                cout << "Enter Voltage: ";
+                cin >> V;
+                cout << "Enter resistance: ";
+                cin >> R;
+              
+               if ( R == 0) 
+                        cout << "Invalid\n";
+                else{
+                    I = V / R;  
+                    cout << "Current: " << I << endl;
+                }
+                    break;
+            case 3:
+                cout << "Enter voltage: ";
+                cin >> V;
+                cout << "Enter Current: ";
+                cin >> I;
+               
+                    if ( I == 0) 
+                        cout << "Invalid\n";
+                    else{ //make sure to add {} to the else 
+                        R = V / I;
+                        cout << "Resistance: " << R << endl;
+                    }
+                        break;
+            
+            default:
+            cout << "Invalid Option \n";
+        }
+                return 0;
+
+            }
