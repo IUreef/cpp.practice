@@ -1,0 +1,17 @@
+#include <iostream> 
+using namespace std;
+int main() {
+    int x;
+    cout << "Enter starting number: \n";
+    cin >> x;
+
+        while( x > 0 ) { // dont forget to do { } so it repeats 
+            x = x - 1;
+            cout << x << endl;
+}  
+    cout << "countdown complete\n";
+    
+            return 0;
+
+
+}
